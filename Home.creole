@@ -1,2 +1,7 @@
 Welcome to the react-grid-layout wiki!
-vvv
+
+Here is a community question. Forgive me if this is the incorrect place to put a community question, and please let me know if editing this is not cool. 
+
+I think a project this great should have a community site started somewhere. 
+
+1. Does anyone know how to use the bounds checking feature of this project? I'd like to keep items from getting pushed down below the initial bounds of the grid. I wish I could specify a max number of rows below which items could not be pushed. Thanks.
