@@ -6,4 +6,5 @@ I think a project this great should have a community site started somewhere.
 
 1. Does anyone know how to use the bounds checking feature of this project? I'd like to keep items from getting pushed down below the initial bounds of the grid. I wish I could specify a max number of rows below which items could not be pushed. Thanks.
 
-Looks like there is currently no way to do this.  [[https://github.com/STRML/react-grid-layout/issues/30|#30]] And like people use the issues for community discussion. If I come up with something, I'll post.
+Looks like there is currently no way to do this. See #30 https://github.com/STRML/react-grid-layout/issues/30
+And like people use the issues for community discussion. If I come up with something, I'll post.
