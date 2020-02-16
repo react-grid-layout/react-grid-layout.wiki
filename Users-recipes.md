@@ -1,7 +1,3 @@
-# Users recipes
-
-Those recipes are community contributions.
-
 ## Access the current breakpoint in responsive mode
 
 The `WidthProvider` component provides a `width` prop to its child.
@@ -50,3 +46,7 @@ import { bottom } from 'react-grid-layout/lib/utils'
 
 Last tested: OK @eric-burel January 2020
 
+
+## <Add your own recipe>
+
+Feel free to contribute to this wiki with new recipe.
