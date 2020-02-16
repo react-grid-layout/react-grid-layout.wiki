@@ -47,6 +47,6 @@ import { bottom } from 'react-grid-layout/lib/utils'
 Last tested: OK @eric-burel January 2020
 
 
-## <Add your own recipe>
+## Add your own recipe
 
 Feel free to contribute to this wiki with new recipe.
