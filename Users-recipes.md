@@ -3,7 +3,7 @@
 The `WidthProvider` component provides a `width` prop to its child.
 Using an intermediate component, you can access this width and easily compute the current breakpoint.
 
-```
+```js
 import { Responsive, WidthProvider } from 'react-grid-layout'
 import { getBreakpointFromWidth } from 'react-grid-layout/lib/responsiveUtils.js'
 
@@ -36,7 +36,7 @@ You can set `x` to 0. You can also set `y` to 0 but it may interfere with existi
 If your grid is compacted vertically, you can use `y=Infinity`. 
 Otherwise, you may want to compute the bottom from the current layout, see the example below. 
 
-```
+```js
 import { bottom } from 'react-grid-layout/lib/utils'
 
 ...
