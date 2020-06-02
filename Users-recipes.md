@@ -9,8 +9,8 @@ import { getBreakpointFromWidth } from 'react-grid-layout/lib/responsiveUtils.js
 
 
 const IntermediateGrid = ({width, ...otherProps}) => {
-    console.log("current breakpoint:", getBreakpointFromWidth(yourBreakpoints, width)
-    return <Reponsive width={width} {...otherProps} />
+    console.log("current breakpoint:", getBreakpointFromWidth(yourBreakpoints, width))
+    return <Responsive width={width} {...otherProps} />
 }
 const FullGrid = WidthProvider(IntermediateGrid);
 ```
