@@ -5,11 +5,9 @@ Using an intermediate component, you can access this width and easily compute th
 
 ```js
 import { Responsive, WidthProvider } from 'react-grid-layout'
-import { getBreakpointFromWidth } from 'react-grid-layout/lib/responsiveUtils.js'
-
 
 const IntermediateGrid = ({width, ...otherProps}) => {
-    console.log("current breakpoint:", getBreakpointFromWidth(yourBreakpoints, width))
+    console.log("current breakpoint:", Responsive.utils.getBreakpointFromWidth(yourBreakpoints, width))
     return <Responsive width={width} {...otherProps} />
 }
 const FullGrid = WidthProvider(IntermediateGrid);
