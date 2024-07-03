@@ -62,7 +62,6 @@ const onDragStop = (layout: Layout[], oldItem: Layout, newItem: Layout) => {
             const index = layout.findIndex(item => item.i == swapTarget.i);
             layout[index].x = oldItem.x;
             layout[index].y = oldItem.y;
-            updateGridOrder(layout);
         }
 };
 
