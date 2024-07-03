@@ -44,37 +44,6 @@ import { bottom } from 'react-grid-layout/lib/utils'
 
 Last tested: OK @eric-burel January 2020
 
-## Allow grid items to swap places
-
-Instead of rearranging the entire grid, it may be desired to only swap two items.
-
-```js
-const onDragStop = (layout: Layout[], oldItem: Layout, newItem: Layout) => {
-        const swapTarget = layout
-            .filter(item => item.i != oldItem.i)
-            .find((item) => item.y === newItem.y && item.x == newItem.x);
-
-        if (!swapTarget) {
-            const index = layout.findIndex(item => item.i == oldItem.i);
-            layout[index].x = oldItem.x;
-            layout[index].y = oldItem.y;
-        } else {
-            const index = layout.findIndex(item => item.i == swapTarget.i);
-            layout[index].x = oldItem.x;
-            layout[index].y = oldItem.y;
-            updateGridOrder(layout);
-        }
-};
-
-<GridLayout
- onDragStop={onDragStop}
- allowOverlap
- ...
->
-...
-</GridLayout>
-```
-
 ## Add your own recipe
 
 Feel free to contribute to this wiki with new recipe.
